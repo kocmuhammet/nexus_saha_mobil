@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "300887336751",
+    "project_id": "nexus-kds",
+    "storage_bucket": "nexus-kds.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:300887336751:android:6c406c50b31bd69e79e3da",
+        "android_client_info": {
+          "package_name": "com.example.nexus_saha_mobil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjtl1JjWq_5tKhp3Xfz9J96whS3FVQdUg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

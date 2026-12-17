@@ -1,0 +1,6 @@
+flutter/ephemeral
+# Firebase gizli anahtarları
+*firebase-adminsdk*.json
+# İsteğe bağlı (eğer projeyi Public yapacaksan bunları da ekleyebilirsin):
+# android/app/google-services.json
+# lib/firebase_options.dart
